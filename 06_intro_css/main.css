@@ -1,0 +1,22 @@
+/* Comentari amb css - Per posar notas pel futur */
+/*
+selector {
+    propietat:valor;
+}
+*/
+
+
+h1 {
+    color: rgb(215, 17, 30);
+    font-size: 45px;
+}
+p{
+    color: rgb(33, 0, 219);
+    font-weight: 100;
+}
+li {
+    color: blue;
+}
+h2 {
+    color: rgba(189, 0, 0, 0.996);
+}
